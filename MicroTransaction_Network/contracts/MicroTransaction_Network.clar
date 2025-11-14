@@ -436,7 +436,6 @@
 )
 
 ;; Public Functions - Payment Channels
-
 (define-public (open-payment-channel
   (recipient principal)
   (deposit uint)
