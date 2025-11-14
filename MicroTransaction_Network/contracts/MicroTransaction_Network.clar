@@ -351,7 +351,6 @@
 )
 
 ;; Public Functions - Batch Payments
-
 (define-public (batch-pay-services
   (service-units (list 50 { service-id: uint, units: uint }))
   (current-time uint))
