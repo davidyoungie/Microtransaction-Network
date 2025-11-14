@@ -144,7 +144,6 @@
   principal
   uint
 )
-
 ;; Batch payment tracking
 (define-map batch-payments
   uint ;; batch-id
