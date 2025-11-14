@@ -65,7 +65,6 @@
     reputation-score: uint
   }
 )
-
 ;; Services offered by providers
 (define-map services
   uint ;; service-id
