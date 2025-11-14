@@ -98,7 +98,6 @@
   principal
   uint
 )
-
 ;; Subscription tracking
 (define-map subscriptions
   { user: principal, provider: principal }
