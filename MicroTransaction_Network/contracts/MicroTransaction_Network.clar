@@ -52,7 +52,6 @@
     last-update: uint
   }
 )
-
 ;; Service Providers (content creators, API providers, etc.)
 (define-map service-providers
   principal
