@@ -484,7 +484,6 @@
     (ok channel-id)
   )
 )
-
 (define-public (close-payment-channel
   (channel-id uint)
   (final-amount uint)
