@@ -273,7 +273,6 @@
 )
 
 ;; Public Functions - User Balance Management
-
 (define-public (deposit-balance (amount uint))
   (let ((current-balance (default-to u0 (map-get? user-balances tx-sender))))
     (asserts! (> amount u0) err-invalid-params)
